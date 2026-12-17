@@ -1,0 +1,317 @@
+[
+  {
+    "id": "meat",
+    "title": "Мясная",
+    "items": [
+      {
+        "name": "Супер мясная",
+        "description": "Двойная порция цыпленка, овощи, фри и сыр.",
+        "photo": "menu-images/meat.webp",
+        "featured": true,
+        "sizes": [
+          {
+            "weight": "500 г",
+            "price": 249
+          },
+          {
+            "weight": "700 г",
+            "price": 314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kurinaya",
+    "title": "Куриная",
+    "items": [
+      {
+        "name": "Классическая",
+        "description": "Цыпленок, овощи, сыр и фирменный соус.",
+        "photo": "menu-images/classic.webp",
+        "featured": true,
+        "sizes": [
+          {
+            "weight": "380 г",
+            "price": 264
+          },
+          {
+            "weight": "460 г",
+            "price": 329
+          },
+          {
+            "weight": "660 г",
+            "price": 394
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "caesar",
+    "title": "Цезарь",
+    "items": [
+      {
+        "name": "Цезарь",
+        "description": "Цыпленок, пекинская капуста и сухарики.",
+        "photo": "menu-images/caesar.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "380 г",
+            "price": 279
+          },
+          {
+            "weight": "460 г",
+            "price": 344
+          },
+          {
+            "weight": "660 г",
+            "price": 409
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cheese",
+    "title": "Сырная",
+    "items": [
+      {
+        "name": "Два сыра",
+        "description": "Цыпленок, томаты и сыр.",
+        "photo": "menu-images/cheese.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "350 г",
+            "price": 294
+          },
+          {
+            "weight": "410 г",
+            "price": 359
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotdog",
+    "title": "Хот-дог",
+    "items": [
+      {
+        "name": "Хот-дог в лаваше",
+        "description": "Сосиски, овощи и картофель фри в тонком лаваше.",
+        "photo": "menu-images/hotdog.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "360 г",
+            "price": 309,
+            "detail": "1 сосиска"
+          },
+          {
+            "weight": "470 г",
+            "price": 374,
+            "detail": "2 сосиски"
+          },
+          {
+            "weight": "690 г",
+            "price": 439,
+            "detail": "3 сосиски"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fajita",
+    "title": "Фахитос",
+    "items": [
+      {
+        "name": "Греческий",
+        "description": "Цыпленок, кукуруза, оливки и маслины.",
+        "photo": "menu-images/fajita.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 324
+          }
+        ]
+      },
+      {
+        "name": "Тропический",
+        "description": "Цыпленок, кукуруза и ананас.",
+        "photo": "menu-images/fajita.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 333
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bun",
+    "title": "В булке",
+    "items": [
+      {
+        "name": "Греческая",
+        "description": "Цыпленок, оливки и маслины.",
+        "photo": "menu-images/bun.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 339
+          }
+        ]
+      },
+      {
+        "name": "Тропическая",
+        "description": "Цыпленок с ананасом.",
+        "photo": "menu-images/bun.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 348
+          }
+        ]
+      },
+      {
+        "name": "Классическая",
+        "description": "Цыпленок с овощами и сыром.",
+        "photo": "menu-images/bun.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 357
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "extras",
+    "title": "Добавки",
+    "items": [
+      {
+        "name": "Мясо, сыр или соус",
+        "description": "Цыпленок, сыр, брусничный соус.",
+        "photo": "menu-images/extras-meat.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Цена за добавку",
+            "price": 119
+          }
+        ]
+      },
+      {
+        "name": "Овощи и ананас",
+        "description": "Халапеньо, оливки, маслины, кукуруза, ананас, айсберг.",
+        "photo": "menu-images/extras-veggie.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Цена за добавку",
+            "price": 129
+          }
+        ]
+      },
+      {
+        "name": "Овощи, фри и соус",
+        "description": "Томаты, огурцы, фри, сухарики, пекинская капуста, укроп, острый соус.",
+        "photo": "menu-images/extras-veggie.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Цена за добавку",
+            "price": 139
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "veggie",
+    "title": "Без мяса",
+    "items": [
+      {
+        "name": "Вегетарианская",
+        "description": "Свежие овощи, фри и сухарики; в составе есть сыр.",
+        "photo": "menu-images/veggie.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "340 г",
+            "price": 369
+          },
+          {
+            "weight": "530 г",
+            "price": 434
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chef",
+    "title": "От шефа",
+    "items": [
+      {
+        "name": "Классическая",
+        "description": "Цыпленок, айсберг, сыр и паприка.",
+        "photo": "menu-images/classic.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 384
+          }
+        ]
+      },
+      {
+        "name": "Сырная",
+        "description": "Цыпленок, сыр, томаты и укроп.",
+        "photo": "menu-images/cheese.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 393
+          }
+        ]
+      },
+      {
+        "name": "Острая",
+        "description": "Халапеньо и острый соус в деревенском лаваше.",
+        "photo": "menu-images/chef-spicy.webp",
+        "featured": true,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 402
+          }
+        ]
+      },
+      {
+        "name": "Брусничная",
+        "description": "Цыпленок с брусничным соусом.",
+        "photo": "menu-images/chef-berry.webp",
+        "featured": false,
+        "sizes": [
+          {
+            "weight": "Порция",
+            "price": 411
+          }
+        ]
+      }
+    ]
+  }
+]
